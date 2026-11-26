@@ -7,12 +7,12 @@
 <meta name="theme-color" content="#f7f3e9" data-flatpaper-theme-color>
 
 <title>fengyua5</title>
-<meta name="description" content="fengyua5收录 29 篇文章，包括提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用、LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑、LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图。">
+<meta name="description" content="fengyua5收录 30 篇文章，包括工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具、提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用、LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑。">
 <meta property="og:type" content="website">
 <meta property="og:title" content="fengyua5">
 <meta property="og:url" content="https://fengyua5.github.io/fengyua5.github.io/">
 <meta property="og:site_name" content="fengyua5">
-<meta property="og:description" content="fengyua5收录 29 篇文章，包括提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用、LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑、LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图。">
+<meta property="og:description" content="fengyua5收录 30 篇文章，包括工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具、提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用、LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑。">
 <meta property="og:locale" content="zh_CN">
 <meta property="article:author" content="fengyua5">
 <meta name="twitter:card" content="summary">
@@ -20,7 +20,7 @@
 
 <link rel="icon" href="/images/favicon.png" type="image/png">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","headline":"fengyua5","name":"fengyua5","description":"fengyua5收录 29 篇文章，包括提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用、LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑、LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图。","url":"https://fengyua5.github.io/fengyua5.github.io/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"fengyua5","url":"https://fengyua5.github.io/fengyua5.github.io/"},"about":"fengyua5"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Blog","headline":"fengyua5","name":"fengyua5","description":"fengyua5收录 30 篇文章，包括工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具、提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用、LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑。","url":"https://fengyua5.github.io/fengyua5.github.io/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"fengyua5","url":"https://fengyua5.github.io/fengyua5.github.io/"},"about":"fengyua5"}</script>
 
 <script>
   (function () {
@@ -282,7 +282,7 @@
         
           
             <a class="site-info__item" href="/archives/">
-              <strong>29</strong>
+              <strong>30</strong>
               <span>文章</span>
             </a>
           
@@ -296,7 +296,7 @@
         
           
             <a class="site-info__item" href="/tags/">
-              <strong>55</strong>
+              <strong>59</strong>
               <span>标签</span>
             </a>
           
@@ -342,7 +342,7 @@
         <a href="/categories/AI/">
           <span class="dot dot-0"></span>
           <strong>AI</strong>
-          <em>12</em>
+          <em>13</em>
         </a>
       
         <a href="/categories/react/">
@@ -388,11 +388,11 @@
         
           <a class="tag-chip tag-chip-0" href="/tags/react/">react</a>
         
-          <a class="tag-chip tag-chip-1" href="/tags/agent/">agent</a>
+          <a class="tag-chip tag-chip-1" href="/tags/Agent/">Agent</a>
         
-          <a class="tag-chip tag-chip-2" href="/tags/Agent/">Agent</a>
+          <a class="tag-chip tag-chip-2" href="/tags/LLM/">LLM</a>
         
-          <a class="tag-chip tag-chip-3" href="/tags/LLM/">LLM</a>
+          <a class="tag-chip tag-chip-3" href="/tags/agent/">agent</a>
         
           <a class="tag-chip tag-chip-4" href="/tags/llm/">llm</a>
         
@@ -429,10 +429,51 @@
   <div class="post-list">
     
       
+<article class="post-card" data-title="工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具">
+  <a class="post-thumb-link" href="/2026/11/25/tool-calling-in-production/" aria-label="工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具">
+    
+<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
+  
+    <img class="paper-thumb__img" src="/img/covers/tool-calling-cover.png" alt="工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具" loading="lazy" referrerpolicy="no-referrer">
+  
+</div>
+
+  </a>
+  <div class="post-card-copy">
+    <h3><a href="/2026/11/25/tool-calling-in-production/">工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具</a></h3>
+    <p>上一篇 提示词工程（四） 的结尾留了一句：模型没有手，工具就是它的手。 这一篇就把这只手拆开看。 先说清楚它和前面几篇的关系，免得重复： 线格式（tool_calls 长什么样、流式怎么分片、...</p>
+    
+      <div class="meta-line meta-line--tags">
+        <span class="meta-tags">
+          
+<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tag flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-tag"></use></svg>
+
+          <a class="meta-tag-link" href="/tags/Agent/">#Agent</a><a class="meta-tag-link" href="/tags/LLM/">#LLM</a><a class="meta-tag-link" href="/tags/%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8/">#工具调用</a><a class="meta-tag-link" href="/tags/Function-Calling/">#Function Calling</a><a class="meta-tag-link" href="/tags/MCP/">#MCP</a><a class="meta-tag-link" href="/tags/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/">#工程实践</a>
+        </span>
+      </div>
+    
+    <div class="meta-line meta-line--tax">
+      <span class="meta-date">
+<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-calendar"></use></svg>
+2026-11-25</span>
+      
+        <span class="meta-cat">
+          
+<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-folder"></use></svg>
+
+          <a class="meta-cat-link" href="/categories/AI/">AI</a>
+        </span>
+      
+    </div>
+  </div>
+</article>
+
+    
+      
 <article class="post-card" data-title="提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用">
   <a class="post-thumb-link" href="/2026/11/07/prompt-engineering-and-caching/" aria-label="提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用">
     
-<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/prompt-engineering-cover.png" alt="提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用" loading="lazy" referrerpolicy="no-referrer">
   
@@ -473,7 +514,7 @@
 <article class="post-card" data-title="LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑">
   <a class="post-thumb-link" href="/2026/10/30/langchain-production-example/" aria-label="LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑">
     
-<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/langchain-production-cover.png" alt="LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑" loading="lazy" referrerpolicy="no-referrer">
   
@@ -514,7 +555,7 @@
 <article class="post-card" data-title="LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图">
   <a class="post-thumb-link" href="/2026/10/29/llm-capabilities-for-agent/" aria-label="LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图">
     
-<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/llm-capabilities-cover.png" alt="LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图" loading="lazy" referrerpolicy="no-referrer">
   
@@ -555,7 +596,7 @@
 <article class="post-card" data-title="LLM 开发（一）：LLM 是什么？从预测下一个 token 到 OpenAI / Anthropic 协议">
   <a class="post-thumb-link" href="/2026/10/28/llm-essentials-for-agent/" aria-label="LLM 开发（一）：LLM 是什么？从预测下一个 token 到 OpenAI / Anthropic 协议">
     
-<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/llm-basics-cover.png" alt="LLM 开发（一）：LLM 是什么？从预测下一个 token 到 OpenAI / Anthropic 协议" loading="lazy" referrerpolicy="no-referrer">
   
@@ -596,7 +637,7 @@
 <article class="post-card" data-title="Pi Agent 的 CodeMode：让 Agent 写代码，而不是刷 600 次工具调用">
   <a class="post-thumb-link" href="/2026/10/27/pi-agent-codemode-refund-case/" aria-label="Pi Agent 的 CodeMode：让 Agent 写代码，而不是刷 600 次工具调用">
     
-<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/codemode-cover.jpg" alt="Pi Agent 的 CodeMode：让 Agent 写代码，而不是刷 600 次工具调用" loading="lazy" referrerpolicy="no-referrer">
   
@@ -637,7 +678,7 @@
 <article class="post-card" data-title="Agent 开发到底该学什么？我整理了一条学习路线">
   <a class="post-thumb-link" href="/2026/10/27/ai-agent-learning-path/" aria-label="Agent 开发到底该学什么？我整理了一条学习路线">
     
-<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/agent-learning-path-wide.png" alt="Agent 开发到底该学什么？我整理了一条学习路线" loading="lazy" referrerpolicy="no-referrer">
   
@@ -678,9 +719,9 @@
 <article class="post-card" data-title="Jev 爆火：一个不说话的 AI 模型，为什么成了 2026 年的现象级玩家">
   <a class="post-thumb-link" href="/2026/10/21/jev-why-it-went-viral-and-open-alternatives/" aria-label="Jev 爆火：一个不说话的 AI 模型，为什么成了 2026 年的现象级玩家">
     
-<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
   
-    <img class="paper-thumb__img" src="/images/cover/mountain.webp" alt="" loading="lazy" referrerpolicy="no-referrer">
+    <img class="paper-thumb__img" src="/images/cover/notebook.webp" alt="" loading="lazy" referrerpolicy="no-referrer">
   
 </div>
 
@@ -719,7 +760,7 @@
 <article class="post-card" data-title="MCP 到底解决了什么？以及你大概率会踩的 10 个坑">
   <a class="post-thumb-link" href="/2026/10/21/mcp-purpose-and-common-pitfalls/" aria-label="MCP 到底解决了什么？以及你大概率会踩的 10 个坑">
     
-<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/mcp-purpose.jpg" alt="MCP 到底解决了什么？以及你大概率会踩的 10 个坑" loading="lazy" referrerpolicy="no-referrer">
   
@@ -760,9 +801,9 @@
 <article class="post-card" data-title="装了 100 个 Skill 后，Agent 突然变笨了？">
   <a class="post-thumb-link" href="/2026/08/03/skill-scale-context-explosion/" aria-label="装了 100 个 Skill 后，Agent 突然变笨了？">
     
-<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
   
-    <img class="paper-thumb__img" src="/images/cover/port.webp" alt="" loading="lazy" referrerpolicy="no-referrer">
+    <img class="paper-thumb__img" src="/images/cover/snowman.webp" alt="" loading="lazy" referrerpolicy="no-referrer">
   
 </div>
 
@@ -777,47 +818,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tag flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-tag"></use></svg>
 
           <a class="meta-tag-link" href="/tags/agent/">#agent</a><a class="meta-tag-link" href="/tags/llm/">#llm</a><a class="meta-tag-link" href="/tags/opencode/">#opencode</a><a class="meta-tag-link" href="/tags/claude-code/">#claude-code</a><a class="meta-tag-link" href="/tags/skill/">#skill</a><a class="meta-tag-link" href="/tags/context-window/">#context-window</a>
-        </span>
-      </div>
-    
-    <div class="meta-line meta-line--tax">
-      <span class="meta-date">
-<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-calendar flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-calendar"></use></svg>
-2026-08-03</span>
-      
-        <span class="meta-cat">
-          
-<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-folder"></use></svg>
-
-          <a class="meta-cat-link" href="/categories/AI/">AI</a>
-        </span>
-      
-    </div>
-  </div>
-</article>
-
-    
-      
-<article class="post-card" data-title="Skills 最佳实践">
-  <a class="post-thumb-link" href="/2026/08/03/skill-loading-and-best-practices/" aria-label="Skills 最佳实践">
-    
-<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
-  
-    <img class="paper-thumb__img" src="/images/cover/snowman.webp" alt="" loading="lazy" referrerpolicy="no-referrer">
-  
-</div>
-
-  </a>
-  <div class="post-card-copy">
-    <h3><a href="/2026/08/03/skill-loading-and-best-practices/">Skills 最佳实践</a></h3>
-    <p>Skill（技能）是 2025 年底 Agent 圈最热门的扩展方式。Anthropic 在 2025 年 12 月把 Agent Skills 开源成开放标准，Codex CLI、Curso...</p>
-    
-      <div class="meta-line meta-line--tags">
-        <span class="meta-tags">
-          
-<svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tag flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-tag"></use></svg>
-
-          <a class="meta-tag-link" href="/tags/agent/">#agent</a><a class="meta-tag-link" href="/tags/opencode/">#opencode</a><a class="meta-tag-link" href="/tags/claude-code/">#claude-code</a><a class="meta-tag-link" href="/tags/best-practice/">#best-practice</a><a class="meta-tag-link" href="/tags/skill/">#skill</a>
         </span>
       </div>
     
@@ -900,6 +900,13 @@
     <ul class="recent-list js-random-posts">
       
         <li>
+          <a class="recent-item" href="/2026/11/25/tool-calling-in-production/">
+            <strong>工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具</strong>
+            <em>2026-11-25</em>
+          </a>
+        </li>
+      
+        <li>
           <a class="recent-item" href="/2026/11/07/prompt-engineering-and-caching/">
             <strong>提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用</strong>
             <em>2026-11-07</em>
@@ -924,13 +931,6 @@
           <a class="recent-item" href="/2026/10/28/llm-essentials-for-agent/">
             <strong>LLM 开发（一）：LLM 是什么？从预测下一个 token 到 OpenAI / Anthropic 协议</strong>
             <em>2026-10-28</em>
-          </a>
-        </li>
-      
-        <li>
-          <a class="recent-item" href="/2026/10/27/pi-agent-codemode-refund-case/">
-            <strong>Pi Agent 的 CodeMode：让 Agent 写代码，而不是刷 600 次工具调用</strong>
-            <em>2026-10-27</em>
           </a>
         </li>
       
