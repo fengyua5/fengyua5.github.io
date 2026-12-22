@@ -16,21 +16,21 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:image" content="https://fengyua5.github.io/img/covers/tool-calling-cover.png">
 <meta property="article:published_time" content="2026-11-25T02:00:00.000Z">
-<meta property="article:modified_time" content="2026-12-14T12:54:48.334Z">
+<meta property="article:modified_time" content="2026-12-22T02:24:13.344Z">
 <meta property="article:author" content="fengyua5">
 <meta property="article:tag" content="Agent">
 <meta property="article:tag" content="LLM">
 <meta property="article:tag" content="工具调用">
+<meta property="article:tag" content="工程实践">
 <meta property="article:tag" content="Function Calling">
 <meta property="article:tag" content="MCP">
-<meta property="article:tag" content="工程实践">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:image" content="https://fengyua5.github.io/img/covers/tool-calling-cover.png">
 <link rel="canonical" href="https://fengyua5.github.io/fengyua5.github.io/2026/11/25/tool-calling-in-production/">
 
 <link rel="icon" href="/images/favicon.png" type="image/png">
 
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具","name":"工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具 | fengyua5","description":"上一篇 提示词工程（四） 的结尾留了一句：模型没有手，工具就是它的手。 这一篇就把这只手拆开看。 先说清楚它和前面几篇的关系，免得重复： 线格式（tool_calls 长什么样、流式怎么分片、OpenAI 和 Anthropic 的字段差异）在 LLM 开发（一） 的第 9 节已经讲透了，这篇不重复； MCP 的定位和 10 个坑在 MCP 到底解决了什么...","url":"https://fengyua5.github.io/fengyua5.github.io/2026/11/25/tool-calling-in-production/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"fengyua5","url":"https://fengyua5.github.io/fengyua5.github.io/"},"image":["https://fengyua5.github.io/fengyua5.github.io/img/covers/tool-calling-cover.png"],"mainEntityOfPage":"https://fengyua5.github.io/fengyua5.github.io/2026/11/25/tool-calling-in-production/","datePublished":"2026-11-25T02:00:00.000Z","dateModified":"2026-12-14T12:54:48.334Z","author":{"@type":"Person","name":"fengyua5"},"publisher":{"@type":"Organization","name":"fengyua5"},"keywords":"Agent, LLM, 工具调用, Function Calling, MCP, 工程实践"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具","name":"工具调用（五）：模型没有手——从 function calling 的协议，到它能可靠调用一百个工具 | fengyua5","description":"上一篇 提示词工程（四） 的结尾留了一句：模型没有手，工具就是它的手。 这一篇就把这只手拆开看。 先说清楚它和前面几篇的关系，免得重复： 线格式（tool_calls 长什么样、流式怎么分片、OpenAI 和 Anthropic 的字段差异）在 LLM 开发（一） 的第 9 节已经讲透了，这篇不重复； MCP 的定位和 10 个坑在 MCP 到底解决了什么...","url":"https://fengyua5.github.io/fengyua5.github.io/2026/11/25/tool-calling-in-production/","inLanguage":"zh-CN","isPartOf":{"@type":"WebSite","name":"fengyua5","url":"https://fengyua5.github.io/fengyua5.github.io/"},"image":["https://fengyua5.github.io/fengyua5.github.io/img/covers/tool-calling-cover.png"],"mainEntityOfPage":"https://fengyua5.github.io/fengyua5.github.io/2026/11/25/tool-calling-in-production/","datePublished":"2026-11-25T02:00:00.000Z","dateModified":"2026-12-22T02:24:13.344Z","author":{"@type":"Person","name":"fengyua5"},"publisher":{"@type":"Organization","name":"fengyua5"},"keywords":"Agent, LLM, 工具调用, 工程实践, Function Calling, MCP"}</script>
 
 <script>
   (function () {
@@ -295,7 +295,7 @@
         
           
             <a class="site-info__item" href="/archives/">
-              <strong>31</strong>
+              <strong>32</strong>
               <span>文章</span>
             </a>
           
@@ -309,7 +309,7 @@
         
           
             <a class="site-info__item" href="/tags/">
-              <strong>62</strong>
+              <strong>65</strong>
               <span>标签</span>
             </a>
           
@@ -401,7 +401,7 @@
           
 <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-tag flatpaper-icon flatpaper-icon--lucide" aria-hidden="true"><use href="/icons.svg#flatpaper-icon-lucide-tag"></use></svg>
 
-          <a class="meta-tag-link" href="/tags/Agent/">#Agent</a><a class="meta-tag-link" href="/tags/LLM/">#LLM</a><a class="meta-tag-link" href="/tags/%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8/">#工具调用</a><a class="meta-tag-link" href="/tags/Function-Calling/">#Function Calling</a><a class="meta-tag-link" href="/tags/MCP/">#MCP</a><a class="meta-tag-link" href="/tags/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/">#工程实践</a>
+          <a class="meta-tag-link" href="/tags/Agent/">#Agent</a><a class="meta-tag-link" href="/tags/LLM/">#LLM</a><a class="meta-tag-link" href="/tags/%E5%B7%A5%E5%85%B7%E8%B0%83%E7%94%A8/">#工具调用</a><a class="meta-tag-link" href="/tags/%E5%B7%A5%E7%A8%8B%E5%AE%9E%E8%B7%B5/">#工程实践</a><a class="meta-tag-link" href="/tags/Function-Calling/">#Function Calling</a><a class="meta-tag-link" href="/tags/MCP/">#MCP</a>
         </span>
       
     </div>
@@ -1142,10 +1142,26 @@
     </header>
     <div class="related-paper__grid">
       
-        <a class="related-card" href="/2026/12/14/deepseek-v41-flash-1214-release/">
+        <a class="related-card" href="/2026/12/22/rag-and-memory-in-production/">
           <span class="related-card__thumb">
             
 <div class="paper-thumb paper-thumb-0 paper-thumb--cover">
+  
+    <img class="paper-thumb__img" src="/img/covers/rag-memory-cover.png" alt="RAG 与记忆（六）：模型不知道的事怎么给——从切分、混合检索，到「答错了是哪一层」" loading="lazy" referrerpolicy="no-referrer">
+  
+</div>
+
+          </span>
+          <span class="related-card__body">
+            <strong class="related-card__title">RAG 与记忆（六）：模型不知道的事怎么给——从切分、混合检索，到「答错了是哪一层」</strong>
+            <em class="related-card__date">2026-12-22</em>
+          </span>
+        </a>
+      
+        <a class="related-card" href="/2026/12/14/deepseek-v41-flash-1214-release/">
+          <span class="related-card__thumb">
+            
+<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/deepseek-1214-cover.jpg" alt="DeepSeek-V4.1-Flash-1214 发布：不涨价、不改接口，这次全押在 Agent 上" loading="lazy" referrerpolicy="no-referrer">
   
@@ -1161,7 +1177,7 @@
         <a class="related-card" href="/2026/11/07/prompt-engineering-and-caching/">
           <span class="related-card__thumb">
             
-<div class="paper-thumb paper-thumb-1 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/prompt-engineering-cover.png" alt="提示词工程（四）：为什么改 prompt 比换模型更划算，以及 prompt 缓存怎么用" loading="lazy" referrerpolicy="no-referrer">
   
@@ -1177,7 +1193,7 @@
         <a class="related-card" href="/2026/10/30/langchain-production-example/">
           <span class="related-card__thumb">
             
-<div class="paper-thumb paper-thumb-2 paper-thumb--cover">
+<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
   
     <img class="paper-thumb__img" src="/img/covers/langchain-production-cover.png" alt="LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑" loading="lazy" referrerpolicy="no-referrer">
   
@@ -1187,22 +1203,6 @@
           <span class="related-card__body">
             <strong class="related-card__title">LLM 开发（三）：用 LangChain 写一个工业级示例——客服工单在生产环境里怎么跑</strong>
             <em class="related-card__date">2026-10-30</em>
-          </span>
-        </a>
-      
-        <a class="related-card" href="/2026/10/29/llm-capabilities-for-agent/">
-          <span class="related-card__thumb">
-            
-<div class="paper-thumb paper-thumb-0 paper-thumb--cover">
-  
-    <img class="paper-thumb__img" src="/img/covers/llm-capabilities-cover.png" alt="LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图" loading="lazy" referrerpolicy="no-referrer">
-  
-</div>
-
-          </span>
-          <span class="related-card__body">
-            <strong class="related-card__title">LLM 基础（二）：LLM 能做什么？从「会生成」到「会做事」的能力地图</strong>
-            <em class="related-card__date">2026-10-29</em>
           </span>
         </a>
       
